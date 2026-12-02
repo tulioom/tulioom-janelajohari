@@ -1,158 +1,110 @@
+# 🪟 Janela de Johari - Relatório de Autoconhecimento
+
 <div align="center">
 
-# 🪟 Janela de Johari
-
-**Explorando o autoconhecimento, a percepção interpessoal e as dinâmicas de convivência em grupo.**
-
-![Aluno](https://img.shields.io/badge/Aluno-T%C3%BAlio%20Abreu%20Mendes%20de%20Assis-2ea44f?style=for-the-badge)
-![Turma](https://img.shields.io/badge/Turma-1%C2%BA%20Ano%20%C3%94mega-0969da?style=for-the-badge)
-![Data](https://img.shields.io/badge/Data-12%2F11%2F2026-8250df?style=for-the-badge)
-![Status](https://img.shields.io/badge/Atividade-Conclu%C3%ADda-success?style=for-the-badge)
+[![GitHub Badge](https://img.shields.io/badge/Atividade-Janela%20de%20Johari-blue?style=for-the-badge&logo=appveyor)](https://github.com/seu-usuario/seu-repositorio)
+[![GitHub Badge](https://img.shields.io/badge/Status-Concluído-brightgreen?style=for-the-badge&logo=checkmarx)](https://github.com/seu-usuario/seu-repositorio)
+[![GitHub Badge](https://img.shields.io/badge/Tecnologia-Markdown-lightgrey?style=for-the-badge&logo=markdown)](https://github.com/seu-usuario/seu-repositorio)
 
 </div>
 
----
-
-<!-- ======================================================================= -->
-<!-- BANNER PRINCIPAL: Substitua o caminho abaixo pela sua imagem de capa    -->
-<!-- ======================================================================= -->
-<div align="center">
-  <img src="./images/banner.png" alt="Banner da Atividade Janela de Johari" width="100%">
-  <br>
-  <sub><em>Espaço reservado para a imagem de capa do projeto (adicione o arquivo em <code>./images/banner.png</code>).</em></sub>
-</div>
+Um projeto escolar focado no desenvolvimento do autoconhecimento e na compreensão da percepção interpessoal, através da ferramenta Janela de Johari.
 
 ---
 
-## 📋 Identificação do Projeto
+## 📋 Identificação
 
-| Informação | Detalhes |
+| Campo | Detalhes |
 | :--- | :--- |
-| **👤 Aluno** | Túlio Abreu Mendes de Assis |
-| **🎓 Turma** | 1º Ano Ômega |
-| **📅 Data** | 12/11/2026 |
-| **🧠 Tema** | Autoconhecimento e Relações Interpessoais (Janela de Johari) |
+| **Aluno** | Túlio Abreu Mendes de Assis |
+| **Turma** | 1º Ano Ômega |
+| **Data** | 12/11/2026 |
 
 ---
 
-## 📖 Sobre a Atividade
+## 🖼️ Minha Janela de Johari
 
-A **Janela de Johari** é uma ferramenta criada pelos psicólogos Joseph Luft e Harrington Ingham com o objetivo de ajudar as pessoas a compreenderem melhor a si mesmas e a forma como se relacionam com os outros. O nome "Johari" vem da junção dos primeiros nomes de seus criadores (**Jo**seph + **Hari**ngton).
+Esta seção apresenta a imagem oficial da atividade realizada, contendo todos os quadrantes e as características listadas.
 
-Na prática escolar, a dinâmica funciona como um espelho social: cada participante escolhe uma lista de adjetivos que acredita definirem sua própria personalidade, enquanto seus colegas de turma também selecionam características que enxergam nele. O cruzamento dessas percepções revela pontos de encontro e diferenças valiosas.
+![Minha Janela de Johari](./images/foto_atividade.png)
 
-### 🎯 Objetivos e Importância
-* **Autoconhecimento:** Permite refletir sobre quem realmente somos, nossas qualidades, hábitos e comportamentos no dia a dia.
-* **Percepção Externa:** Mostra como nossas atitudes impactam e são interpretadas pelas pessoas com quem convivemos na escola e fora dela.
-* **Comunicação e Empatia:** Ajuda a reduzir ruídos de comunicação, incentivando a troca sincera de feedbacks e o fortalecimento dos laços de confiança na turma.
+*Figura 1: Janela de Johari preenchida pelo aluno Túlio Abreu Mendes de Assis.*
+
+---
+
+## 💡 Sobre a Atividade
+
+A **Janela de Johari** é uma ferramenta gráfica e conceitual criada pelos psicólogos Joseph Luft e Harrington Ingham. Seu principal objetivo é auxiliar no entendimento das relações interpessoais e, fundamentalmente, promover o **autoconhecimento**.
+
+Ela é dividida em quatro quadrantes, que representam o "eu" em relação ao "eu mesmo" e aos "outros". Ao preenchê-la, identificamos traços que conhecemos sobre nós e que os outros também veem, traços que escondemos, traços que os outros veem mas nós não percebemos, e traços que são desconhecidos por todos. Essa análise é crucial para melhorar a comunicação, a inteligência emocional e a forma como nos relacionamos com o mundo.
 
 ---
 
 ## 🧩 Os Quatro Quadrantes
 
-A estrutura da Janela de Johari é dividida em **quatro áreas principais**, organizadas de acordo com o que é conhecido ou desconhecido por mim e pelos meus colegas.
+Abaixo, detalho os quatro quadrantes da minha Janela de Johari, conforme a Figura 1.
 
-### 🗺️ Visão Geral da Matriz
+### 🟢 ABERTO
+**Conhecido por mim e pelos outros.**
 
-| | **Conhecido por Mim** | **Desconhecido por Mim** |
-| :--- | :---: | :---: |
-| **Conhecido pelos Outros** | 🟢 **ABERTO** *(27 características)* | 🟡 **PONTO CEGO** *(6 características)* |
-| **Desconhecido pelos Outros** | 🔵 **OCULTO** *(11 características)* | ⚫ **DESCONHECIDO** *(3 características)* |
+Este quadrante contém as informações que são públicas, que eu conheço sobre mim mesmo e que também são visíveis e reconhecidas pelas pessoas ao meu redor.
 
----
-
-### 🟢 1. Quadrante Aberto (Arena)
-> **Definição:** *Conhecido por mim e pelos outros.*  
-> Representa tudo aquilo que eu reconheço em mim mesmo e que também fica evidente para as pessoas ao meu redor através das minhas atitudes, falas e convivência diária. Quanto maior essa área, mais transparente e fluida tende a ser a comunicação.
-
-#### ✨ Características Identificadas (27):
-| | | |
-| :--- | :--- | :--- |
-| • Alegre | • Amigável | • Autêntico |
-| • Comunicativo | • Confiante | • Cooperativo |
-| • Criativo | • Dedicado | • Determinado |
-| • Disciplinado | • Educado | • Empático |
-| • Persistente | • Responsável | • Respeitoso |
-| • Sociável | • Tolerante | • Competente |
-| • Eficiente | • Flexível | • Inteligente |
-| • Otimista | • Prático | • Reflexivo |
-| • Simpático | • Sincero | • Sonhador |
+| Lista de Características |
+| :--- |
+| Alegre, Amigável, Autêntico, Comunicativo, Confiante, Cooperativo, Criativo, Dedicado, Determinado, Disciplinado, Educado, Empático, Persistente, Responsável, Respeitoso, Sociável, Tolerante, Competente, Eficiente, Flexível, Inteligente, Otimista, Prático, Reflexivo, Simpático, Sincero, Sonhador. |
 
 ---
 
-### 🟡 2. Quadrante Ponto Cego
-> **Definição:** *Conhecido pelos outros, mas não por mim.*  
-> Reúne traços de comportamento e qualidades que os meus colegas percebem claramente em mim, mas que eu mesmo nem sempre noto ou costumo subestimar. Receber esse retorno ajuda a enxergar o próprio potencial com mais clareza.
+### 🟡 PONTO CEGO
+**Conhecido pelos outros, mas não por mim.**
 
-#### ✨ Características Identificadas (6):
-| | | |
-| :--- | :--- | :--- |
-| • Atencioso | • Organizado | • Tranquilo |
-| • Generoso | • Justo | • Reservado |
+Este quadrante inclui as características que os outros percebem em mim, mas que, por algum motivo, eu não consigo enxergar ou reconheço conscientemente. É o "cego" para o meu próprio eu.
 
----
-
-### 🔵 3. Quadrante Oculto (Fachada)
-> **Definição:** *Conhecido por mim, mas não pelos outros.*  
-> São características, sentimentos, valores e intenções que eu sei que fazem parte de quem eu sou, mas que nem sempre ficam visíveis para todos, seja por discrição, por falta de oportunidade ou por fazerem parte do meu lado mais pessoal.
-
-#### ✨ Características Identificadas (11):
-| | | |
-| :--- | :--- | :--- |
-| • Comprometido | • Honesto | • Paciente |
-| • Adaptável | • Idealista | • Observador |
-| • Visionário | • Verdadeiro | • Voluntário |
-| • Sensível | • Solidário | |
+| Lista de Características |
+| :--- |
+| Atencioso, Organizado, Tranquilo, Generoso, Justo, Reservado. |
 
 ---
 
-### ⚫ 4. Quadrante Desconhecido
-> **Definição:** *Desconhecido por mim e pelos outros.*  
-> Representa habilidades, posturas e potenciais latentes que ainda não foram totalmente explorados ou percebidos no ambiente escolar, mas que podem se desenvolver conforme novos desafios e experiências forem surgindo.
+### 🔵 OCULTO
+**Conhecido por mim, mas não pelos outros.**
 
-#### ✨ Características Identificadas (3):
-| | | |
-| :--- | :--- | :--- |
-| • Cauteloso | • Proativo | • Analítico |
+Este quadrante refere-se aos meus segredos, sentimentos, medos, desejos e informações privadas que eu conheço, mas que escolho não compartilhar ou que mantenho escondidos das outras pessoas.
 
----
-
-## 📸 Galeria de Fotos
-
-Espaço reservado para os registros visuais da realização da atividade em sala de aula com a turma do **1º Ano Ômega**.
-
-<!-- ======================================================================= -->
-<!-- GALERIA DE FOTOS: Adicione as imagens reais na pasta ./images/          -->
-<!-- ======================================================================= -->
-
-| Registro 01 | Registro 02 | Registro 03 |
-| :---: | :---: | :---: |
-| <!-- Adicione a primeira foto em ./images/foto1.png --> ![Foto 1 da Atividade](./images/foto1.png) | <!-- Adicione a segunda foto em ./images/foto2.png --> ![Foto 2 da Atividade](./images/foto2.png) | <!-- Adicione a terceira foto em ./images/foto3.png --> ![Foto 3 da Atividade](./images/foto3.png) |
-| *Espaço reservado para foto 1* | *Espaço reservado para foto 2* | *Espaço reservado para foto 3* |
-
-> **💡 Nota para edição:** Para exibir as imagens corretamente no GitHub, crie uma pasta chamada `images` na raiz deste repositório e salve os arquivos como `foto1.png`, `foto2.png` e `foto3.png` (ou ajuste as extensões `.jpg`/`.jpeg` nos links acima).
+| Lista de Características |
+| :--- |
+| Comprometido, Honesto, Paciente, Adaptável, Idealista, Observador, Visionário, Verdadeiro, Voluntário, Sensível, Solidário. |
 
 ---
 
-## 💡 Aprendizados
+### ⚫ DESCONHECIDO
+**Desconhecido por mim e pelos outros.**
 
-Realizar a Janela de Johari trouxe reflexões importantes para o meu desenvolvimento pessoal e convivência em grupo:
+Este quadrante engloba potenciais ocultos, talentos latentes, traumas não revelados ou partes da minha personalidade que ainda não foram descobertas por mim ou por qualquer outra pessoa.
 
-* **Valorização da autoimagem:** Ver que muitas qualidades que eu reconheço em mim também são vistas pelos meus colegas (como ser *comunicativo*, *cooperativo*, *empático* e *dedicado*) reforça a confiança na forma como me relaciono com a turma.
-* **Descoberta de novos pontos fortes:** No *Ponto Cego*, características como *organizado*, *tranquilo*, *justo* e *atencioso* mostraram que minhas ações passam segurança e equilíbrio para quem está por perto, mesmo quando eu não percebo isso diretamente.
-* **Oportunidade de abrir novos espaços:** Olhar para o quadrante *Oculto* me fez perceber que posso demonstrar ainda mais o meu lado *paciente*, *solidário*, *observador* e *comprometido* nas atividades coletivas.
-* **Potencial de evolução:** O quadrante *Desconhecido* funciona como um convite para desenvolver cada vez mais meu lado *analítico*, *cauteloso* e *proativo* nos próximos projetos escolares.
+| Lista de Características |
+| :--- |
+| Cauteloso, Proativo, Analítico. |
+
+---
+
+
+---
+
+## 🧠 Aprendizados
+
+Participar da atividade da Janela de Johari foi uma experiência muito reveladora. Ela me proporcionou um momento de reflexão profunda, onde pude confrontar a imagem que tenho de mim mesmo com a visão que meus colegas e professores têm de mim.
+
+O maior aprendizado foi entender que o autoconhecimento não é um estado final, mas um processo contínuo. A ferramenta me mostrou que existem partes da minha personalidade que eu posso trabalhar para expandir o meu "Quadrante Aberto", como a comunicação de algumas das minhas habilidades do "Quadrante Oculto", e também me ajudou a aceitar e refletir sobre os pontos do meu "Ponto Cego".
 
 ---
 
 ## 🏁 Conclusão
 
-Fazer a atividade da Janela de Johari foi uma experiência muito legal e diferente da rotina comum das aulas. No dia a dia da escola, a gente acaba convivendo bastante com os colegas, mas quase nunca para de verdade para pensar em como cada pessoa enxerga a outra ou quais impressões estamos passando.
+Em resumo, fazer essa atividade foi muito legal. Eu nunca tinha parado para pensar desse jeito sobre como as pessoas me veem ou sobre o que eu escondo sem perceber. Foi um processo divertido e que me ajudou a me conhecer melhor.
 
-Ver os resultados divididos nos quatro quadrantes me ajudou a entender melhor tanto os meus pontos fortes quanto características minhas que acabam ficando mais guardadas. Além disso, foi muito bom perceber qualidades que os outros veem em mim e que eu mesmo não costumava reparar. Com certeza, esse exercício vai me ajudar a me conhecer melhor, a me comunicar com mais clareza e a trabalhar ainda melhor em equipe daqui para frente.
+Acho que todo mundo deveria fazer isso, porque é uma forma muito simples de abrir a cabeça e entender melhor quem a gente é e como a gente se relaciona com os amigos e na escola. Estou feliz com o resultado e pretendo usar isso no meu dia a dia.
 
 ---
 
-<div align="center">
-  <sub>Desenvolvido por <strong>Túlio Abreu Mendes de Assis</strong> • 1º Ano Ômega • 12/11/2026</sub>
-</div>
+Made with Túlio's effort.
